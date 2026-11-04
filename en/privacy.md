@@ -4,7 +4,7 @@ lang: en
 ---
 
 
-Last updated: August 5, 2026
+Last updated: November 1, 2026
 
 Roots (the "App") keeps what you record inside your device. The developer does not receive your records.
 
@@ -18,9 +18,9 @@ There is no developer-operated server behind the App. The App itself makes no ne
 
 ## 2. Where Your Records Are Stored
 
-Your journal entries, notes, events, reminders, and habit records — along with any images attached to them — are stored **only on your iPhone**.
+Your journal entries, notes, tasks, events, and habit records — along with any images attached to them — are stored **only on your iPhone**.
 
-They are never transmitted off your device. Deleting the App also deletes this data from your device.
+The App never transmits them off your device. They leave it only when you choose to share them (as text or an image via the share sheet) or export them, and only to the destination you choose. Deleting the App also deletes this data from your device.
 
 ## 3. Device Features and Data
 
@@ -44,6 +44,23 @@ The App uses your **while-in-use** location solely to show the weather and your 
 - The retrieved weather is also **not saved** (it is held in memory for up to one hour to reduce network use)
 - You can stop this at any time from "Settings > Integrations > Weather" in the App
 
+### Calendar (iPhone Calendar Events)
+
+To show your iPhone Calendar events in the App's calendar, on the Today screen, and in widgets, the App **reads only** from Calendar.
+
+- The events are **not saved** in your records. They are read again each time a screen is displayed
+- Only what widgets display (event titles and times, for about two months around today) is kept in an **on-device area** shared between the App and its widgets. It never leaves your device
+- Events are **never transmitted** off your device unless you choose to share them
+- The App **never writes** to Calendar
+- You can stop this at any time by turning off "Settings > Calendar > Show iPhone Calendar" in the App, or revoke access from "Settings > Privacy & Security > Calendars" on your iPhone
+
+### Photos (Add Only)
+
+So that you can save a day as an image with "Save Image" in the share sheet, the App asks for permission to **add photos only**.
+
+- The App **never reads** your photo library (for "Today's photo" and images in entries, it receives only the photos you pick)
+- Permission is requested only the first time you choose "Save Image"
+
 ### Face ID and Passcode
 
 If you enable App Lock, the App uses your device's biometric authentication to unlock.
@@ -52,7 +69,7 @@ If you enable App Lock, the App uses your device's biometric authentication to u
 
 ### Notifications
 
-All notifications for events, reminders, and daily prompts are **local notifications generated on your device**. Their contents never pass through an external server.
+All notifications for events, tasks, and daily prompts are **local notifications generated on your device**. Their contents never pass through an external server.
 
 ## 4. Apple Services
 

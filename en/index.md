@@ -4,7 +4,7 @@ lang: en
 ---
 
 
-Roots is an app for keeping the record of your daily life in one place — journal entries, notes, events, reminders, and habits — light enough that you'll want to open it every day.
+Roots is an app for keeping the record of your daily life in one place — journal entries, notes, tasks, events, and habits — light enough that you'll want to open it every day.
 
 ## Contact
 
@@ -58,7 +58,7 @@ Note that Integrations are a Premium plan feature.
 
 ### Notifications aren't arriving
 
-Check that notifications are allowed under iPhone "Settings > Notifications > Roots". Also confirm that your events and reminders have a date and time set, and, for journal reminders, that "Settings > Notifications > Daily notification" is on in Roots.
+Check that notifications are allowed under iPhone "Settings > Notifications > Roots". Also confirm that your events and tasks have a date and time set, and, for journal reminders, that "Settings > Notifications > Daily notification" is on in Roots.
 
 ### I can't unlock App Lock
 
@@ -68,7 +68,7 @@ If Face ID fails, the App falls back to your device passcode. If that doesn't wo
 
 ### What the free plan includes
 
-All of the recording features are free. There are no limits on journal entries, notes, events, reminders, image attachments, export and import, or App Lock. You can create up to 3 habits.
+All of the recording features are free. There are no limits on journal entries, notes, tasks, events, image attachments, export and import, or App Lock. You can create up to 3 habits.
 
 The free plan is limited as follows:
 

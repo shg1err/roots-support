@@ -4,9 +4,9 @@ lang: en
 ---
 
 
-Last updated: November 1, 2026
+Last updated: November 23, 2026
 
-Roots (the "App") keeps what you record inside your device. The developer does not receive your records.
+Roots (the "App") keeps what you record inside your device and, if you turn on iCloud Sync, inside your own iCloud. The developer does not receive your records.
 
 ## 1. Information the Developer Collects
 
@@ -18,9 +18,18 @@ There is no developer-operated server behind the App. The App itself makes no ne
 
 ## 2. Where Your Records Are Stored
 
-Your journal entries, notes, tasks, events, and habit records — along with any images attached to them — are stored **only on your iPhone**.
+Your journal entries, notes, tasks, events, and habit records — along with any images attached to them — are stored **on your device (iPhone, iPad, or Mac)**.
 
-The App never transmits them off your device. They leave it only when you choose to share them (as text or an image via the share sheet) or export them, and only to the destination you choose. Deleting the App also deletes this data from your device.
+Unless iCloud Sync is on, the App never transmits them off your device. They leave it only when you choose to share them (as text or an image via the share sheet) or export them, and only to the destination you choose. Deleting the App also deletes this data from your device.
+
+### iCloud Sync (Premium)
+
+When you turn on iCloud Sync, your records and attached images are stored in **the iCloud of your Apple Account** and synced to the devices signed in to the same account.
+
+- They are stored in your private area of Apple's iCloud (CloudKit). **The developer can neither see nor receive them**
+- They use your iCloud storage
+- It is off by default. It turns on when you purchase the Premium plan, and you can switch it at any time from "Settings > Sync"
+- Turning it off does not delete the records on your device or in iCloud
 
 ## 3. Device Features and Data
 
@@ -44,15 +53,15 @@ The App uses your **while-in-use** location solely to show the weather and your 
 - The retrieved weather is also **not saved** (it is held in memory for up to one hour to reduce network use)
 - You can stop this at any time from "Settings > Integrations > Weather" in the App
 
-### Calendar (iPhone Calendar Events)
+### Calendar (Calendar App Events)
 
-To show your iPhone Calendar events in the App's calendar, on the Today screen, and in widgets, the App **reads only** from Calendar.
+To show your Calendar app events in the App's calendar, on the Today screen, and in widgets, the App **reads only** from Calendar.
 
 - The events are **not saved** in your records. They are read again each time a screen is displayed
 - Only what widgets display (event titles and times, for about two months around today) is kept in an **on-device area** shared between the App and its widgets. It never leaves your device
 - Events are **never transmitted** off your device unless you choose to share them
 - The App **never writes** to Calendar
-- You can stop this at any time by turning off "Settings > Calendar > Show iPhone Calendar" in the App, or revoke access from "Settings > Privacy & Security > Calendars" on your iPhone
+- You can stop this at any time by turning off "Settings > Calendar > Show Calendar App Events" in the App, or revoke access from "Settings > Privacy & Security > Calendars" on your iPhone
 
 ### Photos (Add Only)
 
@@ -77,6 +86,7 @@ The App uses the following Apple services. Their handling of data is governed by
 
 | Service | Purpose |
 |---|---|
+| iCloud (CloudKit) | iCloud Sync (see "iCloud Sync" above) |
 | WeatherKit | Retrieving weather (see "Location" above) |
 | App Store / StoreKit | Purchasing and verifying the Premium plan |
 
@@ -87,7 +97,8 @@ Apple's Privacy Policy: https://www.apple.com/legal/privacy/en-ww/
 ## 5. Exporting and Deleting Your Data
 
 - **Export**: From "Settings > Data" you can export your records as a JSON file. You choose where to save it. The developer does not receive its contents
-- **Delete**: Removing the App from your iPhone deletes the data stored on your device
+- **Delete**: Removing the App from your device deletes the data stored on it. Records in iCloud remain
+- **Delete records in iCloud**: In your device's Settings, open your name > iCloud > "Manage Storage" > Roots and choose "Delete Data". **This also deletes the records on your synced devices.** Export a backup from "Settings > Data" first
 
 ## 6. Children's Privacy
 

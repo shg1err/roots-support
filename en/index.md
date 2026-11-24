@@ -49,7 +49,7 @@ Without iCloud Sync, Roots stores data only on your device, so **losing the devi
 
 ### Can I use Roots on iPad or Mac?
 
-Yes. Roots runs on iPad and on Mac computers with Apple silicon (the iPad version runs on Mac). On a wide landscape screen, you can see Today, a list, and its contents side by side.
+Yes. Roots runs on iPad and on Mac computers with Apple silicon (the iPad version runs on Mac). On a wide landscape screen, you can see a list and its contents side by side, and on Today you can write today's journal right next to the page.
 
 To use the same records across devices, you need iCloud Sync (Premium). Without it, each device keeps its own records. Health integration is not available on Mac.
 
